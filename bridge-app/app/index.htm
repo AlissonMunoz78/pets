@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetAdopt - Verificación</title>
+    <style>
+        /* Paleta PetAdopt */
+        :root {
+            --primary: #056A55;
+            --secondary: #A86A5A;
+            --bg: #FFFBF0;
+            --text: #2B2D42;
+        }
+
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            height: 100vh; 
+            margin: 0;
+            background: var(--bg); 
+            text-align: center;
+            padding: 20px;
+        }
+
+        .icon { font-size: 60px; margin-bottom: 20px; }
+        h1 { color: var(--primary); font-size: 28px; margin-bottom: 10px; }
+        p { color: var(--text); font-size: 16px; margin-bottom: 30px; line-height: 1.5; }
+
+        .btn { 
+            padding: 18px 40px; 
+            background: var(--primary); 
+            color: white; 
+            border-radius: 100px; 
+            text-decoration: none; 
+            font-weight: 800; 
+            font-size: 16px;
+            box-shadow: 0 4px 15px rgba(5, 106, 85, 0.3);
+            transition: transform 0.2s;
+        }
+
+        .btn:active { transform: scale(0.95); }
+    </style>
+</head>
+<body>
+    <div class="icon">🐾</div>
+    <h1>¡Casi listo!</h1>
+    <p>Hemos verificado tu identidad correctamente.<br>Haz clic abajo para continuar en la aplicación.</p>
+    <a href="examenapp://auth/callback" class="btn">Abrir PetAdopt</a>
+</body>
+</html>
